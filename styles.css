@@ -512,3 +512,77 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .wowp-hero-art .hero-art-bottomline { left:17px; right:17px; font-size:7px; }
   .wowp-wordmark { letter-spacing:.13em; }
 }
+
+
+/* Wide-screen layout: retain the familiar desktop width, then use the room on ultrawide displays. */
+@media (min-width: 1920px) {
+  .section-wrap,
+  .release-inner,
+  .footer-inner {
+    width: min(70vw, 2500px);
+  }
+  .site-header {
+    padding-inline: max(5.4%, calc((100vw - 2500px) / 2));
+  }
+  .topline,
+  .footer-bottom {
+    padding-inline: max(5.4%, calc((100vw - 2500px) / 2));
+  }
+  .history-list,
+  .timeline {
+    max-width: 100%;
+  }
+}
+
+/* Hero: one large insignia, no captions, labels, decorative circles, or pseudo-logo text. */
+.wowp-hero-art {
+  min-height: 410px;
+  max-height: 500px;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(48,65,88,.30), transparent 62%),
+    linear-gradient(145deg, #141a23 0%, #080b10 78%);
+  border: 1px solid rgba(177,183,193,.24);
+}
+.wowp-hero-art::before,
+.wowp-hero-art::after {
+  content: none;
+  display: none;
+}
+.wowp-wing-mark {
+  display: block;
+  position: relative;
+  z-index: 1;
+  width: min(96%, 760px);
+  max-width: 96%;
+  max-height: none;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 25px rgba(0,0,0,.5));
+}
+@media (min-width: 1920px) {
+  .wowp-hero-art {
+    min-height: 470px;
+    max-height: 560px;
+  }
+  .wowp-wing-mark {
+    width: min(98%, 900px);
+  }
+  .hero h1 {
+    font-size: clamp(100px, 5.8vw, 132px);
+  }
+}
+@media (max-width: 700px) {
+  .wowp-hero-art {
+    min-height: 310px;
+    max-height: 350px;
+  }
+  .wowp-wing-mark {
+    width: 94%;
+  }
+}
