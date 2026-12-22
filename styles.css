@@ -421,3 +421,94 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .wowp-logo { width: min(70%, 250px); }
   .hero-art-topline,.hero-art-bottomline { left: 18px; right: 18px; font-size: 7px; }
 }
+
+
+/* Original WoWp-inspired winged insignia — not an official Wargaming logo */
+.wowp-hero-art {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  min-height:410px;
+  max-height:460px;
+  overflow:hidden;
+  position:relative;
+  background:
+    radial-gradient(ellipse at 50% 43%, rgba(45,67,90,.38), transparent 58%),
+    linear-gradient(145deg,#151b24 0%,#080b10 78%);
+  border:1px solid rgba(177,183,193,.24);
+}
+.wowp-hero-art::before {
+  content:"";
+  position:absolute;
+  inset:14px;
+  border:1px solid rgba(177,183,193,.14);
+  pointer-events:none;
+}
+.wowp-hero-art::after {
+  content:"";
+  position:absolute;
+  width:min(76%,390px);
+  height:1px;
+  left:12%;
+  top:50%;
+  background:linear-gradient(90deg,transparent,rgba(177,183,193,.23),transparent);
+  pointer-events:none;
+}
+.wowp-lockup {
+  width:100%;
+  position:relative;
+  z-index:1;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:36px 25px;
+}
+.wowp-wing-mark {
+  display:block;
+  width:min(88%,450px);
+  height:auto;
+  max-height:195px;
+  object-fit:contain;
+  filter:drop-shadow(0 9px 18px rgba(0,0,0,.48));
+}
+.wowp-wordmark {
+  margin-top:10px;
+  color:#d9dfe4;
+  text-align:center;
+  font:600 clamp(19px,2.5vw,29px)/1 var(--font-display);
+  letter-spacing:.2em;
+  text-shadow:0 3px 10px rgba(0,0,0,.65);
+}
+.wowp-wordmark strong { color:#f0f1f2; font-weight:800; }
+.wowp-tagline {
+  margin-top:10px;
+  color:#d33a4c;
+  font:800 8px var(--font-body);
+  letter-spacing:.42em;
+}
+.wowp-hero-art .hero-art-topline,
+.wowp-hero-art .hero-art-bottomline {
+  position:absolute;
+  z-index:2;
+  left:24px;
+  right:24px;
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+  color:#919ba5;
+  font:800 8px var(--font-body);
+  letter-spacing:.16em;
+}
+.wowp-hero-art .hero-art-topline { top:22px; }
+.wowp-hero-art .hero-art-topline span:last-child,
+.wowp-hero-art .hero-art-bottomline span:last-child { color:#d33a4c; }
+.wowp-hero-art .hero-art-bottomline { bottom:22px; color:#828c96; font-size:7px; }
+@media (max-width:700px) {
+  .wowp-hero-art { min-height:310px; max-height:350px; }
+  .wowp-wing-mark { width:min(86%,350px); }
+  .wowp-hero-art .hero-art-topline,
+  .wowp-hero-art .hero-art-bottomline { left:17px; right:17px; font-size:7px; }
+  .wowp-wordmark { letter-spacing:.13em; }
+}
