@@ -18,7 +18,8 @@
     });
   }
 
-  const cards = Array.from(document.querySelectorAll(".mod-card"));
+  const categories = Array.from(document.querySelectorAll(".mod-category"));
+  const options = Array.from(document.querySelectorAll(".mod-option"));
   const filterButtons = Array.from(document.querySelectorAll(".filter-button"));
   const searchInput = document.querySelector("#mod-search");
   const noResults = document.querySelector("#no-results");
@@ -28,13 +29,23 @@
     const term = (searchInput?.value || "").trim().toLowerCase();
     let visible = 0;
 
-    cards.forEach((card) => {
-      const categoryMatches = activeFilter === "all" || card.dataset.category === activeFilter;
-      const searchText = (card.dataset.search + " " + card.textContent).toLowerCase();
-      const searchMatches = !term || searchText.includes(term);
-      const show = categoryMatches && searchMatches;
-      card.hidden = !show;
-      if (show) visible += 1;
+    categories.forEach((category) => {
+      const categoryMatches = activeFilter === "all" || category.dataset.category === activeFilter;
+      const categoryOptions = Array.from(category.querySelectorAll(".mod-option"));
+      let visibleInCategory = 0;
+
+      categoryOptions.forEach((item) => {
+        const searchText = (item.dataset.search + " " + item.textContent).toLowerCase();
+        const searchMatches = !term || searchText.includes(term);
+        const show = categoryMatches && searchMatches;
+        item.hidden = !show;
+        if (show) {
+          visible += 1;
+          visibleInCategory += 1;
+        }
+      });
+
+      category.hidden = !categoryMatches || visibleInCategory === 0;
     });
 
     if (noResults) noResults.hidden = visible !== 0;
