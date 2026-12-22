@@ -736,3 +736,30 @@ body { font-size:16px; line-height:1.65; }
   .mod-card ul { font-size:13px; }
   .footer-links a { font-size:12px; }
 }
+
+
+/* Accessibility floor for secondary labels and microcopy. */
+.topline,
+.brand-copy small,
+.hero-footnote,
+.release-label,
+.release-item small,
+.release-link,
+.card-topline,
+.card-footer,
+.library-note,
+.search-box kbd,
+.panel-header,
+.panel-footer,
+.download-meta,
+.install-caution,
+.timeline-version,
+.text-link,
+.history-summary,
+.history-count,
+.footer-bottom {
+  font-size: 12px;
+}
+.card-code { font-size:11px; }
+.tag-list span { font-size:11px; }
+.year-select-label { font-size:12px; }
