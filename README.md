@@ -53,3 +53,13 @@ The release archive transcribes 88 date labels and 87 descriptions from the orig
 - The homepage hero uses the World of Warplanes game logo identified as an asset from the official 2016 press kit.
 - The small site masthead uses the original CrzyHlfAzn/Wix logo.
 - Mod screenshot galleries currently reference image files on the original Wix static media CDN. Before retiring Wix, copy these files into a local `assets/` folder and update the references so the replacement site no longer depends on Wix.
+
+
+## Fuselage hero asset
+
+The homepage hero is designed to show the World of Warplanes logo as a marking on an aircraft fuselage. Add the supplied image file at:
+
+`assets/wowp-fuselage.jpg`
+
+The transparent game logo remains an image overlay above this background. The image is generated background artwork; the game logo is the actual World of Warplanes mark.
+
