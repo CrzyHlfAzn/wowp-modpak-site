@@ -617,3 +617,61 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .wowp-hero-art { padding:16px; }
   .wowp-official-logo { width:94%; max-height:94%; }
 }
+
+
+/* Aircraft fuselage hero treatment — the real WoWp logo is a painted decal. */
+.wowp-hero-art {
+  min-height: 410px;
+  max-height: 500px;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 26px;
+  border: 1px solid rgba(177,183,193,.32);
+  background-color: #111820;
+  background-image:
+    linear-gradient(90deg, rgba(4,7,11,.10), rgba(4,7,11,.02) 48%, rgba(4,7,11,.2)),
+    url("assets/wowp-fuselage.jpg");
+  background-position: center 48%;
+  background-size: cover;
+}
+.wowp-hero-art::before,
+.wowp-hero-art::after {
+  content: none !important;
+  display: none !important;
+}
+.wowp-official-logo {
+  display: block;
+  position: relative;
+  z-index: 1;
+  width: min(88%, 900px);
+  max-width: 100%;
+  height: auto;
+  max-height: 90%;
+  object-fit: contain;
+  opacity: .96;
+  transform: perspective(1400px) rotateY(-3deg) rotateZ(-.35deg);
+  filter: saturate(.94) drop-shadow(0 3px 5px rgba(0,0,0,.42));
+}
+@media (min-width: 2200px) {
+  .wowp-hero-art {
+    min-height: 470px;
+    max-height: 560px;
+    background-position: center 48%;
+  }
+  .wowp-official-logo { width: min(90%, 1050px); }
+}
+@media (max-width: 700px) {
+  .wowp-hero-art {
+    min-height: 310px;
+    max-height: 350px;
+    padding: 16px;
+  }
+  .wowp-official-logo {
+    width: 92%;
+    transform: perspective(900px) rotateY(-2deg);
+  }
+}
