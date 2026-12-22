@@ -515,14 +515,14 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 
 /* Wide-screen layout: retain the familiar desktop width, then use the room on ultrawide displays. */
-@media (min-width: 1920px) {
+@media (min-width: 2200px) {
   .section-wrap,
   .release-inner,
   .footer-inner {
-    width: min(70vw, 2500px);
+    width: min(72vw, 2500px);
   }
   .site-header {
-    padding-inline: max(5.4%, calc((100vw - 2500px) / 2));
+    padding-inline: max(14vw, calc((100vw - 2500px) / 2));
   }
   .topline,
   .footer-bottom {
@@ -565,7 +565,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   object-fit: contain;
   filter: drop-shadow(0 15px 25px rgba(0,0,0,.5));
 }
-@media (min-width: 1920px) {
+@media (min-width: 2200px) {
   .wowp-hero-art {
     min-height: 470px;
     max-height: 560px;
