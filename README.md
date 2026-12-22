@@ -63,3 +63,10 @@ The homepage hero is designed to show the World of Warplanes logo as a marking o
 
 The transparent game logo remains an image overlay above this background. The image is generated background artwork; the game logo is the actual World of Warplanes mark.
 
+
+
+## Mod catalog structure
+
+The homepage catalog follows the eight groups and named variants shown on the original WoWp mod description page. Each named option is presented as an individual preview-and-description row rather than a multi-image gallery.
+
+Some original Wix image groups contain more images than named options, or fewer images than options. Unmatched images are not assigned to a different mod without a clear label. The Blue / Yellow tracer option is therefore shown without a separate preview pending a confirmed matching screenshot.
