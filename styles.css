@@ -352,3 +352,72 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .timeline-marker { background:#a91e32; }
 .install-caution b { color:#d33a4c; }
 @media (max-width:700px) { .brand-logo{width:40px;height:40px}.footer-brand .brand-logo{width:37px;height:37px}.mod-gallery{grid-template-columns:repeat(3,minmax(0,1fr))} }
+
+
+/* Simple, centered World of Warplanes identity mark */
+.hero-art {
+  min-height: 410px;
+  height: 100%;
+  max-height: 460px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(48,75,112,.28), transparent 61%),
+    linear-gradient(145deg, #111923 0%, #090c12 76%);
+  border: 1px solid rgba(177,183,193,.24);
+}
+.hero-art::before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgba(177,183,193,.13);
+  pointer-events: none;
+}
+.hero-art::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(77%, 350px);
+  aspect-ratio: 1;
+  transform: translate(-50%,-50%);
+  border: 1px solid rgba(177,183,193,.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.wowp-logo {
+  display: block;
+  position: relative;
+  z-index: 1;
+  width: min(68%, 300px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 28px rgba(0,0,0,.45));
+  border: 1px solid rgba(177,183,193,.13);
+}
+.hero-art-topline,
+.hero-art-bottomline {
+  position: absolute;
+  z-index: 2;
+  left: 25px;
+  right: 25px;
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  color: #929aa3;
+  font: 800 8px var(--font-body);
+  letter-spacing: .16em;
+}
+.hero-art-topline { top: 23px; }
+.hero-art-topline span:last-child { color: #d33a4c; }
+.hero-art-bottomline { bottom: 22px; color: #828b95; font-size: 7px; }
+.hero-index { z-index: 3; }
+@media (max-width:700px) {
+  .hero-art { min-height: 310px; max-height: 350px; }
+  .wowp-logo { width: min(70%, 250px); }
+  .hero-art-topline,.hero-art-bottomline { left: 18px; right: 18px; font-size: 7px; }
+}
