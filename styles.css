@@ -1,18 +1,18 @@
 :root {
   color-scheme: dark;
-  --bg: #090f16;
-  --bg-soft: #0d1620;
-  --panel: #101c28;
-  --panel-raised: #142331;
-  --line: rgba(171, 193, 211, .15);
-  --line-strong: rgba(171, 193, 211, .28);
-  --text: #e8eef2;
-  --muted: #9aaab5;
-  --dim: #687b88;
-  --accent: #e16a39;
-  --accent-bright: #ff8750;
-  --accent-soft: rgba(225, 106, 57, .12);
-  --cyan: #71bfce;
+  --bg: #090a0d;
+  --bg-soft: #101216;
+  --panel: #15181d;
+  --panel-raised: #1b1f25;
+  --line: rgba(177, 183, 193, .15);
+  --line-strong: rgba(177, 183, 193, .3);
+  --text: #e9e8e6;
+  --muted: #a5a5a7;
+  --dim: #73777e;
+  --accent: #a91e32;
+  --accent-bright: #d33a4c;
+  --accent-soft: rgba(169, 30, 50, .14);
+  --cyan: #9cabb8;
   --font-display: "Barlow Condensed", Impact, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
   font-family: var(--font-body);
@@ -302,3 +302,53 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .history-marker { top: 19px; }
   .history-count { width: 100%; margin-left: 0; }
 }
+
+
+/* CrzyHlfAzn / WoWp identity refresh */
+.brand-logo { display:block; width:47px; height:47px; object-fit:contain; border:1px solid rgba(177,183,193,.26); background:#111318; padding:2px; }
+.footer-brand .brand-logo { width:40px; height:40px; }
+.brand-copy strong { letter-spacing:.08em; }
+.brand-copy small { color:#89919a; letter-spacing:.15em; }
+.topline { background:#060709; color:#8c9097; }
+.site-header { background:rgba(8,9,12,.97); border-bottom-color:rgba(169,30,50,.32); }
+.header-download { border-color:rgba(169,30,50,.58); }
+.header-download span, .hero h1 em, h2 em, .release-link, .card-arrow, .text-link { color:#d33a4c; }
+.button-primary { background:#a91e32; color:#f5eeee; box-shadow:0 8px 24px rgba(169,30,50,.16); }
+.button-primary:hover { background:#c32a40; }
+.hero-art { background:#0a0c10; border-color:rgba(177,183,193,.22); }
+.hero-game-shot { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; opacity:.48; filter:saturate(.72) contrast(1.12) brightness(.72); }
+.hero-art::after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(90deg,rgba(7,9,12,.42),rgba(7,9,12,.04) 50%,rgba(7,9,12,.55)),linear-gradient(0deg,rgba(7,9,12,.78),transparent 38%,rgba(7,9,12,.22)); }
+.hero-art > :not(.hero-game-shot) { z-index:1; }
+.hero-art .radar { border-color:rgba(190,198,206,.23); }
+.hero-art .radar-cross { background:rgba(190,198,206,.18); }
+.hero-art .art-label b, .art-stamp { color:#d33a4c; }
+.hero-art .art-coordinate { color:#c2c6cb; }
+.art-grid { opacity:.16; }
+.release-bar, .updates-section { background:#101216; }
+.mod-card { min-height:0; background:linear-gradient(145deg,rgba(26,29,35,.96),rgba(14,16,20,.98)); }
+.mod-card:hover { border-color:rgba(211,58,76,.56); background:linear-gradient(145deg,#22262d,#111318); }
+.filter-button:hover, .filter-button.selected { color:#e35b69; border-color:rgba(169,30,50,.56); background:rgba(169,30,50,.13); }
+.eyebrow { color:#d34a59; }
+.eyebrow-number { color:#93979c; }
+.status-dot, .pulse { background:#aeb8bf; box-shadow:0 0 9px rgba(174,184,191,.35); }
+.mod-gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px; width:100%; margin:16px 0 5px; }
+.mod-gallery-item { display:block; min-width:0; aspect-ratio:16/9; overflow:hidden; border:1px solid rgba(171,180,190,.22); background:#07090d; position:relative; }
+.mod-gallery-item::after { content:"↗"; position:absolute; right:5px; bottom:3px; color:#f2e9e9; font-size:11px; opacity:0; text-shadow:0 1px 3px #000; transition:opacity .18s ease; }
+.mod-gallery-item:hover { border-color:rgba(211,58,76,.8); }
+.mod-gallery-item:hover::after { opacity:1; }
+.mod-gallery img { display:block; width:100%; height:100%; object-fit:contain; background:#080a0e; transition:transform .22s ease,filter .22s ease; }
+.mod-gallery-item:hover img { transform:scale(1.045); filter:brightness(1.08); }
+.mod-card h3 { margin-top:13px; }
+.mod-card .card-footer { margin-top:auto; }
+.card-code { color:#89929b; }
+.card-footer { border-top-color:rgba(177,183,193,.15); }
+.download-section { background:#101216; }
+.download-backdrop { opacity:.32; background:radial-gradient(ellipse at 20% 40%,rgba(169,30,50,.12),transparent 42%),repeating-linear-gradient(135deg,transparent 0 90px,rgba(171,180,190,.026) 90px 91px); }
+.download-panel { background:#090b0f; }
+.file-type { border-color:rgba(169,30,50,.5); color:#db5360; }
+.file-type-alt { border-color:rgba(171,180,190,.35); color:#b6c0c8; }
+.download-warning { background:rgba(169,30,50,.055); }
+.step-number, .timeline-version { color:#d33a4c; }
+.timeline-marker { background:#a91e32; }
+.install-caution b { color:#d33a4c; }
+@media (max-width:700px) { .brand-logo{width:40px;height:40px}.footer-brand .brand-logo{width:37px;height:37px}.mod-gallery{grid-template-columns:repeat(3,minmax(0,1fr))} }
