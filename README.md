@@ -50,5 +50,6 @@ The release archive transcribes 88 date labels and 87 descriptions from the orig
 
 ## Branding and image assets
 
-- `wowp-mark.svg` is an original fan-site wing insignia created for this redesign. It is WoWp-inspired, not an official Wargaming logo.
-- The small masthead logo and modification screenshots currently load from the original Wix static media CDN. Before retiring Wix, copy those assets into a local `assets/` folder and update the image paths so the new site is independent of Wix.
+- The homepage hero uses the World of Warplanes game logo identified as an asset from the official 2016 press kit.
+- The small site masthead uses the original CrzyHlfAzn/Wix logo.
+- Mod screenshot galleries currently reference image files on the original Wix static media CDN. Before retiring Wix, copy these files into a local `assets/` folder and update the references so the replacement site no longer depends on Wix.
