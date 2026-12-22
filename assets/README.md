@@ -1,0 +1,1 @@
+Place the supplied fuselage background image in this folder as wowp-fuselage.jpg. The homepage hero references assets/wowp-fuselage.jpg.
