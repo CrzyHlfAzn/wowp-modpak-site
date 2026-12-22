@@ -69,7 +69,7 @@
   const year = document.querySelector("#year");
   if (year) year.textContent = String(new Date().getFullYear());
 
-  const sections = Array.from(document.querySelectorAll("main section[id]"));
+  const sections = Array.from(document.querySelectorAll("main > section[id]"));
   const links = Array.from(document.querySelectorAll(".nav-link"));
   if ("IntersectionObserver" in window) {
     const observer = new IntersectionObserver((entries) => {
