@@ -45,3 +45,8 @@ The release archive transcribes 88 date labels and 87 descriptions from the orig
 - Review mod descriptions and creator credits.
 - Test desktop and mobile layouts.
 - Keep the original Wix site available until the replacement has been reviewed and launched.
+
+
+## Brand and screenshot assets
+
+The design uses the original Wix `Logo2.png` and module screenshots currently served from the original Wix static media URLs. These are temporary external asset references so images display while the Wix repository remains online. Before retiring Wix, copy the logo and screenshots into a local `assets/` folder in both repositories and update references to local paths.
