@@ -47,6 +47,8 @@ The release archive transcribes 88 date labels and 87 descriptions from the orig
 - Keep the original Wix site available until the replacement has been reviewed and launched.
 
 
-## Brand and screenshot assets
 
-The design uses the original Wix `Logo2.png` and module screenshots currently served from the original Wix static media URLs. These are temporary external asset references so images display while the Wix repository remains online. Before retiring Wix, copy the logo and screenshots into a local `assets/` folder in both repositories and update references to local paths.
+## Branding and image assets
+
+- `wowp-mark.svg` is an original fan-site wing insignia created for this redesign. It is WoWp-inspired, not an official Wargaming logo.
+- The small masthead logo and modification screenshots currently load from the original Wix static media CDN. Before retiring Wix, copy those assets into a local `assets/` folder and update the image paths so the new site is independent of Wix.
